@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="56" viewBox="0 0 200 56" role="img">
+<style>.a{animation:pop .45s ease both}.r{animation:rise .5s ease both}.f{animation:flip .5s ease both}
+@keyframes pop{from{opacity:0}to{opacity:1}}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes flip{from{opacity:0;transform:rotateX(80deg)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="200" height="56" rx="12" fill="#ffffff"/><g class="r" style="animation-delay:0.45s"><rect x="1" y="1" width="198" height="54" rx="12" fill="#ffffff" stroke="#d8dee4"/><g transform="translate(16,12)"><rect x="3" y="7" width="26" height="18" rx="3" fill="none" stroke="#e5484d" stroke-width="2.5"/><path d="M4 9l12 9L28 9" fill="none" stroke="#e5484d" stroke-width="2.5" stroke-linecap="round"/></g><text x="60" y="35" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1f2328">Email</text></g></svg>
